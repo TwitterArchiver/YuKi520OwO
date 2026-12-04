@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1479730386431545346",
+    "conversation_id": "2117635156706238513",
+    "created_at": "2026-11-03T15:08:59.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:08:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117635156706238513"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiaoyuzhiyao/s…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/xiaoyuzhiyao/status/2117624622237819277",
+          "start": 4,
+          "url": "https://t.co/LVq6ORcv8H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117635156706238513",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117624622237819277",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "已加入 https://t.co/LVq6ORcv8H"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2117624595826237440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNQWanaYAAGImc.jpg",
+        "width": 819
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479730386431545346",
+        "conversation_id": "2117635156706238513",
+        "created_at": "2026-11-03T15:08:59.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:08:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117635156706238513"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiaoyuzhiyao/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/xiaoyuzhiyao/status/2117624622237819277",
+              "start": 4,
+              "url": "https://t.co/LVq6ORcv8H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117635156706238513",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117624622237819277",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "已加入 https://t.co/LVq6ORcv8H"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117624595826237440"
+          ]
+        },
+        "author_id": "1767820111602503680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117624622237819277",
+        "created_at": "2026-11-03T14:27:08.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:27:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117624622237819277"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qnuE8AQH4n",
+              "end": 159,
+              "expanded_url": "https://x.com/xiaoyuzhiyao/status/2117624622237819277/photo/1",
+              "media_key": "3_2117624595826237440",
+              "start": 136,
+              "url": "https://t.co/qnuE8AQH4n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117624622237819277",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117624595826237440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "frngov.org",
+                "end": 253,
+                "expanded_url": "http://frngov.org",
+                "start": 230,
+                "url": "https://t.co/euTFXr7dFo"
+              }
+            ]
+          },
+          "text": "🏳️‍🌈 接納所有性少數群體，讓每一種真實的自己都有歸屬。\n\n歡迎來到「雌二喵聯邦共和國」——一個有貓貓、有共同理想，也有你的位置的虛擬國。🐾\n\n無論你是同性戀、雙性戀、跨性別、非二元、間性、無性戀光譜，或其他性少數群體的一員，我們都歡迎你。\n\n名字由你選，認同由你定。\n在這裡，用喜歡的名字相遇，分享生活，一起建立尊重差異、彼此陪伴的共同體。\n\n我們是虛擬國，相遇與認同卻可以很真實。\n\n「於分子與貓科之中，鑄吾等之真形。」\n\n🐱 來雌二喵，找到你的同類。\nhttps://t.co/euTFXr7dFo"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🏳️‍🌈 接納所有性少數群體，讓每一種真實的自己都有歸屬。\n\n歡迎來到「雌二喵聯邦共和國」——一個有貓貓、有共同理想，也有你的位置的虛擬國。🐾\n\n無論你是同性戀、雙性戀、跨性別、非二元、間性、無性戀光譜，或其他性少數群體的一員，我們都歡迎你。\n\n名字由你選，認同由你定。 https://t.co/qnuE8AQH4n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-01-08T08:23:35.000Z",
+        "description": "含糖MTX🍥（中国から来た男の娘です、よろしくお願いします！）/日本語は勉強します、いま会話は難しいです、ごめんなさい！/二次元/美味しもの/可愛いもの/maimaidx/用一生补偿@xiaoyuzhiyao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 91,
+                "username": "xiaoyuzhiyao"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/SnowHouse520",
+                "end": 23,
+                "expanded_url": "https://t.me/SnowHouse520",
+                "start": 0,
+                "url": "https://t.co/axh3i8J6us"
+              }
+            ]
+          }
+        },
+        "id": "1479730386431545346",
+        "is_identity_verified": false,
+        "location": "中国（及港澳台）/日本/泰国等",
+        "most_recent_tweet_id": "2117635156706238513",
+        "name": "千雪🍥OverDose🏳️‍⚧️",
+        "pinned_tweet_id": "2065363151705837568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479730386431545346/1742329722",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015642955131052032/ffRPqfc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8740,
+          "following_count": 1156,
+          "like_count": 16400,
+          "listed_count": 18,
+          "media_count": 355,
+          "tweet_count": 2596
+        },
+        "url": "https://t.co/axh3i8J6us",
+        "username": "YuKi520OwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-13T07:49:01.000Z",
+        "description": "沙田区｜小男娘｜心/生理性别女｜xxy 但是手术了\n好东西都在咱的亮点里哦｜我觉得我是男娘因为这样相处起来会比较舒服｜172 42.5kg｜\n没有门槛 有什么想聊的可以直接私聊我\n理学心理学毕业但是想当心理医生",
+        "id": "1767820111602503680",
+        "is_identity_verified": false,
+        "location": "广东",
+        "most_recent_tweet_id": "2117624622237819277",
+        "name": "小雨",
+        "pinned_tweet_id": "2064455743248711936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767820111602503680/1792611677",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082082719748829184/BjzF9OzR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4227,
+          "following_count": 24,
+          "like_count": 416,
+          "listed_count": 14,
+          "media_count": 216,
+          "tweet_count": 796
+        },
+        "url": "",
+        "username": "xiaoyuzhiyao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

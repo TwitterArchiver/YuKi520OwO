@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1479730386431545346",
+    "conversation_id": "2117596316440334513",
+    "created_at": "2026-11-03T12:34:39.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T13:34:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117596316440334513"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiaoyuzhiyao/s…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/xiaoyuzhiyao/status/2117595259941314833",
+          "start": 9,
+          "url": "https://t.co/SRSOrXpn2K"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117596316440334513",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117595259941314833",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "建议mtf都试试 https://t.co/SRSOrXpn2K"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15083,
+        "height": 1440,
+        "media_key": "13_2117595031137890304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117595031137890304/img/Eh13LfP07hz90nap.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117595031137890304/vid/avc1/1260x720/ZtZJhw7gbc0US7pr.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117595031137890304/vid/avc1/472x270/x0Z5--vKmHeE9Fha.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117595031137890304/pl/aHbVCJfLdEbLdoyH.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117595031137890304/vid/avc1/2520x1440/OpIhsO3bWXytDtfp.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117595031137890304/vid/avc1/630x360/9Bk3pm00ME8aU1CF.mp4"
+          }
+        ],
+        "width": 2520
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2117595031095939072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWM1dhabEAA042r.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479730386431545346",
+        "conversation_id": "2117596316440334513",
+        "created_at": "2026-11-03T12:34:39.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:34:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117596316440334513"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiaoyuzhiyao/s…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/xiaoyuzhiyao/status/2117595259941314833",
+              "start": 9,
+              "url": "https://t.co/SRSOrXpn2K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117596316440334513",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117595259941314833",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "建议mtf都试试 https://t.co/SRSOrXpn2K"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117595031137890304",
+            "3_2117595031095939072"
+          ]
+        },
+        "author_id": "1767820111602503680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117595259941314833",
+        "created_at": "2026-11-03T12:30:27.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:30:07.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117595175845498953",
+          "2117595259941314833"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bgmLbhJizA",
+              "end": 160,
+              "expanded_url": "https://x.com/xiaoyuzhiyao/status/2117595259941314833/video/1",
+              "media_key": "13_2117595031137890304",
+              "start": 137,
+              "url": "https://t.co/bgmLbhJizA"
+            },
+            {
+              "display_url": "pic.x.com/bgmLbhJizA",
+              "end": 160,
+              "expanded_url": "https://x.com/xiaoyuzhiyao/status/2117595259941314833/video/1",
+              "media_key": "3_2117595031095939072",
+              "start": 137,
+              "url": "https://t.co/bgmLbhJizA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117595259941314833",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117595031137890304"
+          },
+          {
+            "media_key": "3_2117595031095939072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 206,
+                "start": 202,
+                "tag": "跨性别"
+              },
+              {
+                "end": 211,
+                "start": 207,
+                "tag": "MTF"
+              },
+              {
+                "end": 217,
+                "start": 212,
+                "tag": "嗓音训练"
+              },
+              {
+                "end": 221,
+                "start": 218,
+                "tag": "练声"
+              },
+              {
+                "end": 227,
+                "start": 222,
+                "tag": "女声练习"
+              },
+              {
+                "end": 231,
+                "start": 228,
+                "tag": "药娘"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "xyn.yn.cn",
+                "end": 200,
+                "expanded_url": "http://xyn.yn.cn",
+                "start": 177,
+                "url": "https://t.co/Qu2kXWjDvT"
+              }
+            ]
+          },
+          "text": "给mtf推荐个网站\n深夜，关上门，小声地对着手机说一句话。\n\n吃药不会让声音变女，但声音是可以练出来的。\n练声小屋会告诉你，这一次的音高、共鸣和声音重量在哪里，\n再给你一个刚好够得着的小目标。\n\n不用注册，打开浏览器就能用。\n录音在你的浏览器里分析，不想公开就没人看得到。\n每天练一点，记下每一天的进步。\n\n🏳️‍⚧️ 练声小屋 · 听见自己的声音\n👉 https://t.co/Qu2kXWjDvT\n\n#跨性别 #MTF #嗓音训练 #练声 #女声练习 #药娘"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "给mtf推荐个网站\n深夜，关上门，小声地对着手机说一句话。\n\n吃药不会让声音变女，但声音是可以练出来的。\n练声小屋会告诉你，这一次的音高、共鸣和声音重量在哪里，\n再给你一个刚好够得着的小目标。\n\n不用注册，打开浏览器就能用。\n录音在你的浏览器里分析，不想公开就没人看得到。 https://t.co/bgmLbhJizA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-01-08T08:23:35.000Z",
+        "description": "含糖MTX🍥（中国から来た男の娘です、よろしくお願いします！）/日本語は勉強します、いま会話は難しいです、ごめんなさい！/二次元/美味しもの/可愛いもの/maimaidx/用一生补偿@xiaoyuzhiyao",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 91,
+                "username": "xiaoyuzhiyao"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/SnowHouse520",
+                "end": 23,
+                "expanded_url": "https://t.me/SnowHouse520",
+                "start": 0,
+                "url": "https://t.co/axh3i8J6us"
+              }
+            ]
+          }
+        },
+        "id": "1479730386431545346",
+        "is_identity_verified": false,
+        "location": "中国（及港澳台）/日本/泰国等",
+        "most_recent_tweet_id": "2117596316440334513",
+        "name": "千雪🍥OverDose🏳️‍⚧️",
+        "pinned_tweet_id": "2065363151705837568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479730386431545346/1742329722",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2015642955131052032/ffRPqfc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8740,
+          "following_count": 1156,
+          "like_count": 16398,
+          "listed_count": 18,
+          "media_count": 355,
+          "tweet_count": 2596
+        },
+        "url": "https://t.co/axh3i8J6us",
+        "username": "YuKi520OwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-13T07:49:01.000Z",
+        "description": "沙田区｜小男娘｜心/生理性别女｜xxy 但是手术了\n好东西都在咱的亮点里哦｜我觉得我是男娘因为这样相处起来会比较舒服｜172 42.5kg｜\n没有门槛 有什么想聊的可以直接私聊我\n理学心理学毕业但是想当心理医生",
+        "id": "1767820111602503680",
+        "is_identity_verified": false,
+        "location": "广东",
+        "most_recent_tweet_id": "2117595259941314833",
+        "name": "小雨",
+        "pinned_tweet_id": "2064455743248711936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767820111602503680/1792611677",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082082719748829184/BjzF9OzR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4224,
+          "following_count": 23,
+          "like_count": 415,
+          "listed_count": 14,
+          "media_count": 215,
+          "tweet_count": 792
+        },
+        "url": "",
+        "username": "xiaoyuzhiyao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
